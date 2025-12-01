@@ -1,0 +1,2 @@
+Hello! This is a sample text written into data.txt.
+File I/O with exception handling example.
